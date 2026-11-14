@@ -15,6 +15,9 @@ I build production web apps and teach 30+ students how to build their own.
 ![Profile Views](https://komarev.com/ghpvc/?username=Peter-diper&color=38BDF8&style=for-the-badge&label=PROFILE+VIEWS)
 ![GitHub followers](https://img.shields.io/github/followers/Peter-diper?style=for-the-badge&color=38BDF8&labelColor=0D1117)
 
+<!-- 🐱 Wandering cat (needs cat.svg in the repo root) -->
+<img src="./cat.svg" alt="Wandering cat" width="100%" />
+
 </div>
 
 <br/>
