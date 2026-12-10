@@ -63,7 +63,7 @@ I also teach web development and AI tools to **30+ students**, covering HTML, CS
 <tr>
 <td width="50%" valign="top">
 
-### 🛒 ProStore
+### 🛒 Panora
 
 **Full-stack e-commerce platform**
 
@@ -71,7 +71,7 @@ Next.js · PostgreSQL · Prisma · NextAuth
 
 Authentication (credentials + OAuth), product catalog, cart system. Migrated independently from Prisma 6 to Prisma 7's adapter-based architecture mid-build.
 
-**[🔗 Live Demo](https://prostore-inky-rho.vercel.app/)** &nbsp;|&nbsp; **[📂 Code](https://github.com/Peter-diper/Prostore)**
+**[🔗 Live Demo](https://prostore-inky-rho.vercel.app/)** &nbsp;|&nbsp; **[📂 Code](https://github.com/Peter-diper/panora)**
 
 </td>
 <td width="50%" valign="top">
@@ -112,7 +112,7 @@ React · TypeScript · React Query · Tailwind CSS · RAWG API
 
 ## 📚 Currently Building
 
-Working through advanced Next.js patterns — server actions, auth architecture, and database design — while shipping ProStore to production.
+Working through advanced Next.js patterns — server actions, auth architecture, and database design — while shipping Panora to production.
 
 <br/>
 
