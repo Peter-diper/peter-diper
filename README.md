@@ -11,7 +11,7 @@
 [![Telegram](https://img.shields.io/badge/Telegram-TheDevMarco-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/TheDevMarco)
 [![Instagram](https://img.shields.io/badge/Instagram-rasool._.fada-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/rasool._.fada)
 
-<img src="./cat.svg" alt="Wandering cat" width="100%" />
+<img src="./cat-and-mouse.svg" alt="A playful 3D-style cat chases a little mouse across the page" width="100%" />
 
 </div>
 
