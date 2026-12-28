@@ -27,10 +27,9 @@ A work-in-progress e-commerce application designed to explore the full path from
 
 ### More of my work
 
-| Project | What it does | |
-| :--- | :--- | :--- |
-| **PropertyPulse** | Real estate listings, advanced search, authentication and messaging. | [Code](https://github.com/Peter-diper/Show-Your-Property) · [Demo](https://show-your-property-qurz.vercel.app/) |
-| **GameHub** | Typed API requests, filters, infinite scrolling and state management. | [Code](https://github.com/Peter-diper/Game-Hub) |
+<img src="./other-projects.svg" alt="PropertyPulse and GameHub projects" width="100%" />
+
+**PropertyPulse:** [Code](https://github.com/Peter-diper/Show-Your-Property) · [Demo](https://show-your-property-qurz.vercel.app/) &nbsp;&nbsp; **GameHub:** [Code](https://github.com/Peter-diper/Game-Hub)
 
 ## Technologies
 
