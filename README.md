@@ -21,7 +21,7 @@ Also known as Marco. I teach web development and AI to **30+ students**.
 
 **Full-stack e-commerce · In development**
 
-a work-in-progress e-commerce application designed to explore the full path from product browsing to checkout and order management. I'm working on the admin experience, database integration, image uploads and payments.
+A work-in-progress e-commerce application designed to explore the full path from product browsing to checkout and order management. I'm working on the admin experience, database integration, image uploads and payments.
 
 `Next.js` `TypeScript` `PostgreSQL` `Prisma` `Auth.js`
 
