@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="164" viewBox="0 0 1000 164" role="img" aria-labelledby="title">
+<title id="title">Panora — a full-stack e-commerce application in development</title>
+<style>
+  .name { fill:#3e342b; }
+  .secondary { fill:#796956; }
+  .accent { fill:#967b5f; }
+  .rule { stroke:#d4c7b6; }
+  @media (prefers-color-scheme: dark) {
+    .name { fill:#eee5d9; }
+    .secondary { fill:#b9ab9a; }
+    .accent { fill:#c1a68b; }
+    .rule { stroke:#4c4238; }
+  }
+</style>
+<path d="M24 24H976M24 145H976" class="rule" stroke-width="1" opacity=".8"/>
+<text x="35" y="52" font-family="Arial,sans-serif" font-size="11" letter-spacing="2.8" class="accent" font-weight="600">FEATURED PROJECT · 01</text>
+<text x="32" y="104" font-family="Georgia,serif" font-size="52" letter-spacing="-1.6" class="name">Panora</text>
+<text x="35" y="127" font-family="Arial,sans-serif" font-size="14" class="secondary">Full-stack commerce · In development</text>
+<g font-family="Arial,sans-serif" font-size="15" class="secondary">
+ <text x="970" y="68" text-anchor="end">Storefront / Checkout / Admin</text>
+ <text x="970" y="97" font-size="12" text-anchor="end" class="accent">Next.js · PostgreSQL · Prisma</text>
+</g>
+</svg>
