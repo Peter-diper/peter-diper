@@ -55,8 +55,12 @@ Also known as Marco. I teach web development and AI to **30+ students**.
 ![Profile views](https://komarev.com/ghpvc/?username=Peter-diper&color=A88966&style=flat-square&label=PROFILE+VIEWS)
 ![GitHub followers](https://img.shields.io/github/followers/Peter-diper?style=flat-square&color=A88966&labelColor=5E4835)
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Peter-diper&amp;show_icons=true&amp;hide_border=true&amp;bg_color=F8F3E9&amp;title_color=5E4835&amp;text_color=75614D&amp;icon_color=A88966" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Peter-diper&amp;layout=compact&amp;hide_border=true&amp;bg_color=F8F3E9&amp;title_color=5E4835&amp;text_color=75614D" alt="Most used languages" />
+
+<img src="./github-statistics.svg" alt="GitHub statistics: 520 contributions in the last year, 76 public repositories, 68 stars, and primary language breakdown" width="100%" />
+
+<sub>Local snapshot: last 12 months, December 28, 2026. Live streak card below shows all-time contributions.</sub>
+
+<br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Peter-diper&amp;hide_border=true&amp;background=F8F3E9&amp;ring=A88966&amp;fire=A88966&amp;currStreakLabel=5E4835&amp;sideNums=5E4835&amp;currStreakNum=5E4835&amp;sideLabels=75614D&amp;dates=75614D" alt="GitHub contribution streak" />
 
