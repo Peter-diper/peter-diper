@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="160" viewBox="0 0 1000 160" role="img" aria-labelledby="title description">
+<title id="title">More of my work</title><desc id="description">PropertyPulse: real estate listings, advanced search, authentication and messaging. GameHub: typed API requests, filters, infinite scrolling and state management.</desc>
+<defs><linearGradient id="background" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#f0e4d3"/></linearGradient></defs>
+<rect x=".5" y=".5" width="999" height="159" rx="10" fill="url(#background)" stroke="#ded1bd"/>
+<g font-family="Arial,sans-serif">
+<text x="35" y="29" fill="#927753" font-size="11" font-weight="600" letter-spacing="2">PROJECT</text>
+<text x="316" y="29" fill="#927753" font-size="11" font-weight="600" letter-spacing="2">WHAT IT DOES</text>
+<path d="M35 41H965 M35 99H965" stroke="#ded1bd" stroke-width="1"/>
+<text x="35" y="68" fill="#a88c70" font-size="11" letter-spacing="1">02</text>
+<text x="68" y="74" fill="#3c3025" font-size="20" font-family="Georgia,serif">PropertyPulse</text>
+<text x="316" y="73" fill="#6b5643" font-size="14">Real estate listings, advanced search, authentication and messaging.</text>
+<text x="35" y="126" fill="#a88c70" font-size="11" letter-spacing="1">03</text>
+<text x="68" y="132" fill="#3c3025" font-size="20" font-family="Georgia,serif">GameHub</text>
+<text x="316" y="131" fill="#6b5643" font-size="14">Typed API requests, filters, infinite scrolling and state management.</text>
+</g></svg>
