@@ -17,7 +17,7 @@ Also known as Marco. I teach web development and AI to **30+ students**.
 
 ## Featured work
 
-<a href="https://github.com/Peter-diper/Panora"><img src="./panora-feature-v3.svg" alt="Panora: full-stack commerce project in development" width="100%" /></a>
+<a href="https://github.com/Peter-diper/Panora"><img src="./panora-feature-v2.svg" alt="Panora: full-stack commerce project in development" width="100%" /></a>
 
 A work-in-progress e-commerce application designed to explore the full path from product browsing to checkout and order management. I'm working on the admin experience, database integration, image uploads and payments.
 
