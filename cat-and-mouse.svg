@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="160" viewBox="0 0 920 160" role="img" aria-labelledby="title description">
+<title id="title">A little 3D-style cat and mouse chase</title>
+<desc id="description">A curious golden cat races after a tiny slate-blue mouse carrying cheese. The cheerful chase loops across the profile.</desc>
+<defs>
+  <radialGradient id="fur" cx="30%" cy="20%" r="83%"><stop stop-color="#FFF1C9"/><stop offset=".48" stop-color="#FBCB7A"/><stop offset="1" stop-color="#B87842"/></radialGradient>
+  <radialGradient id="head" cx="35%" cy="19%" r="85%"><stop stop-color="#FFF6DD"/><stop offset=".47" stop-color="#FFDB94"/><stop offset="1" stop-color="#C58D50"/></radialGradient>
+  <radialGradient id="muzzle" cx="35%" cy="15%" r="80%"><stop stop-color="#FFFAEE"/><stop offset="1" stop-color="#E9CAA0"/></radialGradient>
+  <radialGradient id="ear" cx="40%" cy="20%" r="90%"><stop stop-color="#FFC9B5"/><stop offset="1" stop-color="#D77B76"/></radialGradient>
+  <radialGradient id="mouse" cx="29%" cy="15%" r="88%"><stop stop-color="#E8F0FA"/><stop offset=".55" stop-color="#AABBD4"/><stop offset="1" stop-color="#61708D"/></radialGradient>
+  <radialGradient id="mouseEar" cx="35%" cy="25%" r="82%"><stop stop-color="#FCE8E8"/><stop offset="1" stop-color="#D39AAE"/></radialGradient>
+  <linearGradient id="tail" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#FDDD9D"/><stop offset="1" stop-color="#B77940"/></linearGradient>
+  <linearGradient id="mouseTail" x1="0" x2="1"><stop stop-color="#D4A7BD"/><stop offset="1" stop-color="#8E6889"/></linearGradient>
+  <linearGradient id="cheese" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#FFEA7D"/><stop offset="1" stop-color="#F5A44D"/></linearGradient>
+  <linearGradient id="line"><stop stop-color="#94A3B8" stop-opacity="0"/><stop offset=".2" stop-color="#94A3B8" stop-opacity=".34"/><stop offset=".8" stop-color="#94A3B8" stop-opacity=".34"/><stop offset="1" stop-color="#94A3B8" stop-opacity="0"/></linearGradient>
+  <radialGradient id="shadow"><stop stop-color="#18263C" stop-opacity=".28"/><stop offset="1" stop-color="#18263C" stop-opacity="0"/></radialGradient>
+  <clipPath id="frame"><rect width="920" height="160" rx="8"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <path d="M58 127 H862" stroke="url(#line)" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- The cat and mouse run at the same pace, with gentle animation layered on top. -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="-265 0" to="960 0" dur="9.5s" repeatCount="indefinite"/>
+    <!-- mouse -->
+    <g transform="translate(166 0)">
+      <ellipse cx="42" cy="125" rx="39" ry="7" fill="url(#shadow)"/>
+      <g transform="translate(0 100)">
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur=".38s" repeatCount="indefinite"/>
+          <path d="M18 10 C-10 18 -25 6 -29 15 C-33 24 -41 22 -44 18" fill="none" stroke="url(#mouseTail)" stroke-width="4" stroke-linecap="round">
+            <animate attributeName="d" values="M18 10 C-10 18 -25 6 -29 15 C-33 24 -41 22 -44 18;M18 10 C-10 4 -25 12 -29 20 C-33 27 -41 23 -44 17;M18 10 C-10 18 -25 6 -29 15 C-33 24 -41 22 -44 18" dur=".65s" repeatCount="indefinite"/>
+          </path>
+          <g transform="translate(28 17)">
+            <g><animateTransform attributeName="transform" type="rotate" values="-20;30;-20" dur=".38s" repeatCount="indefinite"/><ellipse cx="-5" cy="4" rx="7" ry="3" fill="#75839b"/></g>
+          </g>
+          <ellipse cx="32" cy="4" rx="26" ry="17" fill="url(#mouse)" stroke="#66758c" stroke-opacity=".45"/>
+          <ellipse cx="56" cy="-1" rx="19" ry="15" fill="url(#mouse)"/>
+          <ellipse cx="46" cy="-14" rx="10" ry="12" fill="url(#mouse)"/>
+          <ellipse cx="46" cy="-14" rx="6.8" ry="8" fill="url(#mouseEar)"/>
+          <ellipse cx="37" cy="-13" rx="7" ry="9" fill="#8496b0"/>
+          <ellipse cx="63" cy="-3" rx="2.7" ry="3.1" fill="#28364d"/>
+          <circle cx="64" cy="-4" r=".85" fill="#ffffff"/>
+          <ellipse cx="74" cy="3" rx="3.8" ry="2.5" fill="#9d5a77"/>
+          <path d="M69 4l10 4M69 6l10 7" fill="none" stroke="#65758d" stroke-width=".8" stroke-linecap="round"/>
+          <g transform="translate(30 17)">
+            <g><animateTransform attributeName="transform" type="rotate" values="24;-30;24" dur=".38s" repeatCount="indefinite"/><ellipse cx="5" cy="4" rx="7" ry="3.5" fill="#92a4bc"/></g>
+          </g>
+          <g transform="translate(67 10) rotate(-12)">
+            <path d="M0 0 L17 -5 L21 10 L0 10Z" fill="url(#cheese)" stroke="#d88a3d" stroke-width=".8" stroke-linejoin="round"/>
+            <circle cx="9" cy="6" r="2" fill="#e2a247"/><circle cx="15" cy="1" r="1.5" fill="#e2a247"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <!-- cat -->
+    <ellipse cx="50" cy="125" rx="67" ry="10" fill="url(#shadow)"/>
+    <g transform="translate(10 85)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur=".46s" repeatCount="indefinite"/>
+        <g transform="translate(6 6)">
+          <g><animateTransform attributeName="transform" type="rotate" values="-16;10;-16" dur=".67s" repeatCount="indefinite"/>
+            <path d="M14 5 C-9 12 -25 -4 -36 -21 C-45 -34 -55 -27 -50 -17" fill="none" stroke="#aa713e" stroke-width="17" stroke-linecap="round"/>
+            <path d="M14 4 C-9 11 -25 -5 -36 -22 C-45 -34 -55 -27 -50 -17" fill="none" stroke="url(#tail)" stroke-width="13" stroke-linecap="round"/>
+            <path d="M-39 -25l-8 7M-31 -18l-7 6" fill="none" stroke="#ac7343" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+          </g>
+        </g>
+        <g transform="translate(9 20)">
+          <g><animateTransform attributeName="transform" type="rotate" values="26;-32;26" dur=".46s" repeatCount="indefinite"/><rect x="-7" y="-2" width="14" height="25" rx="7" fill="#bd844b"/><ellipse cx="-1" cy="22" rx="11" ry="6" fill="#ddaa6c"/></g>
+        </g>
+        <g transform="translate(64 20)">
+          <g><animateTransform attributeName="transform" type="rotate" values="-25;32;-25" dur=".46s" repeatCount="indefinite"/><rect x="-7" y="-2" width="14" height="25" rx="7" fill="#b77e49"/><ellipse cx="4" cy="22" rx="11" ry="6" fill="#d7a162"/></g>
+        </g>
+        <ellipse cx="34" cy="5" rx="49" ry="28" fill="url(#fur)" stroke="#ae7742" stroke-opacity=".45"/>
+        <path d="M5 -17q7 13 3 22M17 -21q7 12 4 22M29 -22q7 11 4 18" stroke="#bb804b" stroke-width="4" opacity=".58" stroke-linecap="round" fill="none"/>
+        <ellipse cx="58" cy="14" rx="25" ry="15" fill="#ffe5b6" opacity=".6"/>
+        <g transform="translate(68 -11)">
+          <path d="M-23 -17 L-31 -46 Q-33 -52 -27 -50 L-3 -32Z" fill="url(#fur)" stroke="#bd8650" stroke-width="1"/>
+          <path d="M-22 -23 L-27 -43 L-9 -29Z" fill="url(#ear)"/>
+          <path d="M13 -29 L31 -48 Q37 -53 36 -45 L37 -16Z" fill="url(#fur)" stroke="#bd8650" stroke-width="1"/>
+          <path d="M20 -28 L31 -42 L32 -20Z" fill="url(#ear)"/>
+          <ellipse cx="7" cy="-4" rx="43" ry="33" fill="url(#head)" stroke="#b37c44" stroke-opacity=".5"/>
+          <path d="M-2 -34l3 11M8 -35l2 10M18 -33l1 9" fill="none" stroke="#c38a50" stroke-width="3.5" stroke-linecap="round" opacity=".65"/>
+          <ellipse cx="-7" cy="6" rx="16" ry="11" fill="url(#muzzle)"/>
+          <ellipse cx="19" cy="6" rx="18" ry="12" fill="url(#muzzle)"/>
+          <ellipse cx="-8" cy="-7" rx="6.4" ry="8.3" fill="#324354"/>
+          <ellipse cx="23" cy="-7" rx="6.4" ry="8.3" fill="#324354"/>
+          <circle cx="-6" cy="-10" r="2.3" fill="#fff"/><circle cx="25" cy="-10" r="2.3" fill="#fff"/>
+          <path d="M6 3 Q12 0 18 3 Q18 6 12 9 Q6 6 6 3" fill="#bd7474"/>
+          <path d="M12 9v4 M12 13q-4 5-9 1 M12 13q5 5 10 0" stroke="#845f57" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+          <path d="M-14 8l-24 -4M-14 13l-23 3M32 8l18 -5M32 13l19 2" stroke="#9e795a" stroke-width="1.2" stroke-linecap="round" opacity=".8"/>
+          <ellipse cx="-22" cy="10" rx="6" ry="3" fill="#eea5a0" opacity=".58"/><ellipse cx="35" cy="10" rx="5" ry="3" fill="#eea5a0" opacity=".55"/>
+        </g>
+        <g transform="translate(24 20)">
+          <g><animateTransform attributeName="transform" type="rotate" values="-26;32;-26" dur=".46s" repeatCount="indefinite"/><rect x="-7" y="-2" width="15" height="26" rx="7" fill="url(#fur)"/><ellipse cx="-3" cy="23" rx="12" ry="6.5" fill="#ffe2b1"/><path d="M-6 24v3 M-1 24v3" stroke="#c69771" opacity=".65" stroke-width="1" stroke-linecap="round"/></g>
+        </g>
+        <g transform="translate(78 19)">
+          <g><animateTransform attributeName="transform" type="rotate" values="25;-32;25" dur=".46s" repeatCount="indefinite"/><rect x="-7" y="-2" width="15" height="26" rx="7" fill="url(#fur)"/><ellipse cx="5" cy="23" rx="12" ry="6.5" fill="#ffe2b1"/><path d="M2 24v3 M7 24v3" stroke="#c69771" opacity=".65" stroke-width="1" stroke-linecap="round"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</g>
+</svg>
