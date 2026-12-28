@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title description">
+<title id="title">Batman in the shadows of Gotham</title>
+<desc id="description">Batman watches Gotham beneath a smoldering red sky. His nearly black silhouette, narrow white eyes, and wind-tossed cape stand out against the embers of dusk.</desc>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1b080e"/><stop offset=".35" stop-color="#661b12"/><stop offset=".71" stop-color="#bb3e13"/><stop offset="1" stop-color="#f07120"/></linearGradient>
+ <radialGradient id="sunset" cx=".49" cy=".87" r=".72"><stop stop-color="#ff9b37" stop-opacity=".85"/><stop offset=".35" stop-color="#e45217" stop-opacity=".57"/><stop offset=".72" stop-color="#9b1c12" stop-opacity=".28"/><stop offset="1" stop-color="#16070b" stop-opacity="0"/></radialGradient>
+ <linearGradient id="cloud" x1="0" x2=".95" y1="0" y2=".6"><stop stop-color="#16070a" stop-opacity="0"/><stop offset=".43" stop-color="#1a070c" stop-opacity=".87"/><stop offset="1" stop-color="#351019" stop-opacity="0"/></linearGradient>
+ <linearGradient id="cape" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#24171b"/><stop offset=".23" stop-color="#100e13"/><stop offset=".72" stop-color="#08090c"/><stop offset="1" stop-color="#030509"/></linearGradient>
+ <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#121319"/><stop offset=".25" stop-color="#101116"/><stop offset=".75" stop-color="#06070b"/><stop offset="1" stop-color="#020305"/></linearGradient>
+ <linearGradient id="cowl" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#242126"/><stop offset=".31" stop-color="#111217"/><stop offset=".68" stop-color="#06070a"/><stop offset="1" stop-color="#030405"/></linearGradient>
+ <linearGradient id="roof" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#101218"/><stop offset="1" stop-color="#030509"/></linearGradient>
+ <linearGradient id="rim"><stop stop-color="#e95f24" stop-opacity=".58"/><stop offset=".45" stop-color="#ae3820" stop-opacity=".23"/><stop offset="1" stop-color="#200d15" stop-opacity="0"/></linearGradient>
+ <radialGradient id="vignette" cx=".5" cy=".48" r=".7"><stop offset=".3" stop-color="#13070d" stop-opacity="0"/><stop offset="1" stop-color="#060408" stop-opacity=".85"/></radialGradient>
+ <filter id="eyeGlow" x="-80%" y="-250%" width="260%" height="600%"><feGaussianBlur stdDeviation="1.15"/></filter>
+ <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+ <clipPath id="frame"><rect width="1000" height="270" rx="8"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1000" height="270" fill="url(#sky)"/>
+ <rect width="1000" height="270" fill="url(#sunset)"/>
+ <!-- Slow smoke banks, loosely shifting as the night rolls in. -->
+ <g fill="url(#cloud)">
+  <path d="M-120 40 C4 12 95 69 190 44 S357 9 461 48 S680 31 805 16 S1006 47 1120 22 L1120 80 C980 100 840 67 740 80 S560 94 437 74 S254 84 137 70 S-5 91 -120 70Z">
+   <animateTransform attributeName="transform" type="translate" values="-20 0;22 4;-20 0" dur="19s" repeatCount="indefinite"/>
+  </path>
+  <path opacity=".65" d="M-180 117 C-56 79 78 145 197 109 S345 83 470 111 S680 101 799 88 S980 122 1150 92 L1150 155 C1021 147 916 161 797 143 S611 146 468 132 S210 161 109 137 S-60 144 -180 153Z">
+   <animateTransform attributeName="transform" type="translate" values="25 0;-28 -3;25 0" dur="26s" repeatCount="indefinite"/>
+  </path>
+ </g>
+ <rect width="1000" height="270" filter="url(#grain)" opacity=".085" style="mix-blend-mode:soft-light"/>
+ <!-- Layered art-deco skyline. -->
+ <path d="M0 192H26V162H40V150H58V162H75V190H94V179H105V132H119V119H135V132H151V180H172V162H187V147H203V162H219V198H253V174H268V162H282V174H296V211H326V186H352V210H402V270H0Z M1000 183H980V144H964V133H950V144H936V187H917V163H899V143H884V133H868V143H850V185H824V203H809V166H786V152H770V166H746V201H720V183H700V171H679V183H660V221H630V270H1000Z" fill="#33161b" opacity=".8"/>
+ <g fill="#e2773a" opacity=".27">
+  <path d="M114 142h4v11h-4z M125 142h4v11h-4z M136 142h4v11h-4z M114 160h4v11h-4z M136 160h4v11h-4z M191 171h4v12h-4z M199 171h4v12h-4z M275 184h3v10h-3z M774 179h4v8h-4z M784 179h4v8h-4z M875 154h4v12h-4z M887 154h4v12h-4z M875 174h4v12h-4z M955 157h4v10h-4z M965 157h4v10h-4z"/>
+ </g>
+ <path d="M0 210H34V192H52V200H78V170H90V147H99V170H112V212H145V193H178V226H206V204H231V193H252V204H284V233H326V224H350V270H0Z M1000 205H979V184H950V211H917V196H891V159H879V143H870V159H856V220H828V202H800V207H782V233H748V218H713V246H672V270H1000Z" fill="#130d13"/>
+ <path d="M78 171H112M891 160H856M98 148v-13M870 143v-15" stroke="#481b1a" stroke-width="1.2" fill="none" opacity=".8"/>
+ <!-- Cape moves gently; the silhouette stays powerful and still. -->
+ <path fill="url(#cape)" stroke="#100a0d" stroke-width="2" d="M420 104 C371 103 329 126 282 151 C228 179 155 167 78 164 C155 198 201 213 233 252 C248 220 278 218 297 270 L746 270 C764 234 791 230 819 260 C822 218 859 200 884 208 C874 179 913 163 967 155 C848 149 786 156 711 129 C660 110 619 91 577 103 Z">
+  <animate attributeName="d" dur="4.8s" repeatCount="indefinite" values="M420 104 C371 103 329 126 282 151 C228 179 155 167 78 164 C155 198 201 213 233 252 C248 220 278 218 297 270 L746 270 C764 234 791 230 819 260 C822 218 859 200 884 208 C874 179 913 163 967 155 C848 149 786 156 711 129 C660 110 619 91 577 103 Z;M420 104 C371 103 329 132 282 153 C220 181 155 155 65 171 C144 189 200 210 234 247 C248 218 278 225 298 270 L749 270 C764 230 791 238 819 250 C822 214 859 197 884 201 C874 177 913 150 981 147 C848 151 786 167 711 127 C660 108 619 95 577 103 Z;M420 104 C371 103 329 126 282 151 C228 179 155 167 78 164 C155 198 201 213 233 252 C248 220 278 218 297 270 L746 270 C764 234 791 230 819 260 C822 218 859 200 884 208 C874 179 913 163 967 155 C848 149 786 156 711 129 C660 110 619 91 577 103 Z"/>
+ </path>
+ <path d="M431 106 C367 121 336 168 284 230 M567 109 C627 125 695 192 760 249 M601 107 C730 160 800 164 901 157 M402 115 C318 160 220 179 126 172" stroke="url(#rim)" fill="none" stroke-width="1.5" opacity=".56"/>
+ <!-- Broad shoulders and strong, graphic noir silhouette. -->
+ <path d="M450 89 C411 101 390 99 365 123 C340 148 331 199 315 270 H685 C667 206 655 151 634 128 C610 102 584 99 551 89 Z" fill="url(#suit)" stroke="#100c10" stroke-width="1"/>
+ <path d="M446 104 C404 109 378 133 370 171 L348 270 M554 103 C600 111 624 135 637 176 L654 270" stroke="url(#rim)" stroke-width="2" fill="none"/>
+ <path d="M453 113 C454 147 474 163 500 169 C526 163 546 147 547 113 L568 120 L586 184 L569 260 H431 L414 184 L432 120Z" fill="#0b0c11"/>
+ <path d="M424 165Q456 150 482 168 M518 168Q543 150 576 165M500 180v51" stroke="#242128" stroke-opacity=".48" stroke-width="2.2" fill="none"/>
+ <!-- Subdued emblem, almost lost in the shadows. -->
+ <path d="M451 182 Q465 177 475 180 L488 169 L496 181 L500 173 L504 181 L512 169 L525 180 Q535 177 549 182 Q538 186 535 198 Q521 190 514 201 L500 214 L486 201 Q479 190 465 198 Q462 186 451 182Z" fill="#141216" opacity=".9"/>
+ <!-- Cowl: no features other than the eyes. -->
+ <path d="M454 45 L451 13 Q451 7 455 12 L474 33 Q487 25 500 25 Q513 25 526 33 L545 12 Q549 7 549 13 L546 45 C558 58 556 81 549 100 L535 121 L518 135 L500 141 L482 135 L465 121 L451 100 C444 81 442 58 454 45Z" fill="url(#cowl)" stroke="#09080b" stroke-width="1.3"/>
+ <path d="M454 43L451 13L474 34 Q486 26 500 27" stroke="#f26b33" stroke-opacity=".32" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+ <path d="M546 44L549 13L526 34" stroke="#8f3828" stroke-opacity=".3" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+ <path d="M447 79 Q452 67 464 63 L488 68 L500 83 L512 68 L536 63 Q548 67 553 79 L547 102 L533 122 L517 134 L500 140 L483 134 L467 122 L453 102Z" fill="#050609"/>
+ <path d="M463 68 L486 74 L481 79 L469 77Z M514 74 L537 68 L531 77 L519 79Z" fill="#f3fcff" opacity=".65" filter="url(#eyeGlow)">
+  <animate attributeName="opacity" values=".4;.88;.4" dur="4s" repeatCount="indefinite"/>
+ </path>
+ <path d="M463 68 L486 74 L481 79 L469 77Z M514 74 L537 68 L531 77 L519 79Z" fill="#eaf7ff">
+  <animate attributeName="opacity" values="1;1;.92;1" keyTimes="0;.48;.51;1" dur="5.8s" repeatCount="indefinite"/>
+ </path>
+ <!-- Rooftop edge framing the scene. -->
+ <path d="M0 243 L1000 252 L1000 270 H0Z" fill="url(#roof)"/>
+ <path d="M0 243 L1000 252" stroke="#603326" stroke-opacity=".48" stroke-width="1"/>
+ <rect width="1000" height="270" fill="url(#vignette)" pointer-events="none"/>
+</g>
+</svg>
