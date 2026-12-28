@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="245" viewBox="0 0 1000 245" role="img" aria-labelledby="title description">
+<title id="title">Peter and Marco — web developer and educator</title>
+<desc id="description">A warm ivory and espresso editorial profile banner, inspired by a softly lit modern café.</desc>
+<defs>
+ <linearGradient id="paper" x1="0" x2="1" y1="0" y2=".8"><stop stop-color="#fffdf8"/><stop offset=".54" stop-color="#faf5ea"/><stop offset="1" stop-color="#e8d9c5"/></linearGradient>
+ <radialGradient id="lamp" cx=".5" cy=".4" r=".55"><stop stop-color="#fffdf0" stop-opacity=".99"/><stop offset=".37" stop-color="#fff5c9" stop-opacity=".65"/><stop offset="1" stop-color="#ffebba" stop-opacity="0"/></radialGradient>
+ <linearGradient id="arch" x1="0" x2=".95" y1="0" y2="1"><stop stop-color="#dccab3"/><stop offset="1" stop-color="#f8efdf"/></linearGradient>
+ <linearGradient id="globe" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#fffefb"/><stop offset=".66" stop-color="#fff3da"/><stop offset="1" stop-color="#cba879"/></linearGradient>
+ <linearGradient id="table" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#b4936b"/><stop offset="1" stop-color="#e5d2b6"/></linearGradient>
+ <radialGradient id="shade"><stop stop-color="#71553c" stop-opacity=".19"/><stop offset="1" stop-color="#71553c" stop-opacity="0"/></radialGradient>
+ <clipPath id="frame"><rect width="1000" height="245" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1000" height="245" fill="url(#paper)"/>
+ <path d="M651 245V67C651-7 732-49 800-26C858-6 884 34 884 87V245Z" fill="#e1d3c0" opacity=".58"/>
+ <path d="M683 245V72C683 16 733-14 785-8C838-2 869 33 869 84V245Z" fill="url(#arch)" stroke="#d4c2a9" stroke-width="1"/>
+ <path d="M707 245V88C707 40 738 10 778 10C819 10 849 43 849 88V245" stroke="#fefaf1" stroke-width="1" fill="#f3e8d8" opacity=".7"/>
+ <path d="M769 10V245 M707 103H849" stroke="#d7c6ad" stroke-width="1" opacity=".67"/>
+ <path d="M919 0L850 245H1000V0Z" fill="#fffdf8" opacity=".23"/>
+ <circle cx="866" cy="79" r="118" fill="url(#lamp)"/>
+ <path d="M866 0V44" stroke="#8f775e" stroke-width="1.8"/>
+ <rect x="860" y="42" width="12" height="7" rx="2" fill="#b59672"/>
+ <circle cx="866" cy="67" r="23" fill="url(#globe)" stroke="#e5d3b8" stroke-width=".8"/>
+ <circle cx="860" cy="60" r="8" fill="#ffffff" opacity=".37"/>
+ <ellipse cx="841" cy="222" rx="104" ry="15" fill="url(#shade)"/>
+ <path d="M722 218 Q842 202 962 218 L962 245 H722Z" fill="url(#table)" opacity=".92"/>
+ <!-- Discreet sculptural coffee cup on the side table. -->
+ <ellipse cx="840" cy="209" rx="34" ry="7" fill="#d2bd9e"/>
+ <path d="M855 188h8a9 9 0 0 1 0 18h-10" fill="none" stroke="#f8f3e8" stroke-width="4"/>
+ <path d="M818 182h37v13c0 11-7 16-18.5 16s-18.5-5-18.5-16Z" fill="#fffaf0" stroke="#decbb1" stroke-width=".5"/>
+ <ellipse cx="836.5" cy="182" rx="18.5" ry="4.8" fill="#fdf7e9" stroke="#dfcfba" stroke-width=".6"/>
+ <ellipse cx="836.5" cy="182.5" rx="14.5" ry="3" fill="#8b644b"/>
+ <path d="M830 168q-4-7 1-13M840 168q4-7 0-13" stroke="#fdfaf2" stroke-width="1.4" stroke-linecap="round" fill="none" opacity=".8"/>
+ <path d="M64 50 H106" stroke="#ae8f64" stroke-width="2" stroke-linecap="round"/>
+ <text x="64" y="75" fill="#826e55" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" letter-spacing="3.3">DEVELOPER  /  EDUCATOR</text>
+ <text x="61" y="141" fill="#342b23" font-family="Georgia, 'Times New Roman', serif" font-size="60" letter-spacing="-2" font-weight="400">Peter.</text>
+ <text x="249" y="141" fill="#8b7158" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-style="italic">Marco.</text>
+ <text x="65" y="177" fill="#544839" font-family="Arial, Helvetica, sans-serif" font-size="17">Thoughtful interfaces. Practical software.</text>
+ <text x="65" y="201" fill="#887765" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing=".5">React · TypeScript · Next.js</text>
+ <rect x=".5" y=".5" width="999" height="244" rx="14" fill="none" stroke="#d9cbb7"/>
+</g>
+</svg>
